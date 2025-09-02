@@ -5,7 +5,7 @@ on:
 
 jobs:
   issue-links:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       pull-requests: write
     steps:
